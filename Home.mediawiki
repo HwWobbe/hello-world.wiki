@@ -1,7 +1,9 @@
-Welcome to the hello-world wiki!
+Welcome to my hello-world wiki!
 
-For the moment, this is just a learning exercise.
+=== For the moment ... ===
+* This is just a learning exercise.
 
+==== Markup ====
 * I should ascertain what type of wiki this is.
 ** It seems I can select among the supported Markup types, dynamically.
 * ...
