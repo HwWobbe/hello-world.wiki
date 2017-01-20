@@ -2,6 +2,10 @@ Welcome to my hello-world wiki!
 
 === For the moment ... ===
 * This is just a learning exercise.
+* I am however, making a few notes regarding the issue of wether to use a local Git version that sync back here, or not
+** There are twio contenders (so far) ...
+*** The one provided by Git
+*** ...
 
 ==== Markup ====
 * I should ascertain what type of wiki this is.
