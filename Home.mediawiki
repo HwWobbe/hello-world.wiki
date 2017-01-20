@@ -10,6 +10,8 @@ Welcome to my hello-world wiki!
 ==== Updating ====
 * I seem to be missing the subtleties of Branches & Commits.
 * I likely have created some inconsistencies already.
+* Clones may well be independent copies.
+** careless changes will then need to be reconciled.
 
 ==== Markup ====
 * I should ascertain what type of wiki this is.
