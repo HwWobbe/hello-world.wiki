@@ -7,6 +7,10 @@ Welcome to my hello-world wiki!
 *** The one provided by Git
 *** ...
 
+==== Updating ====
+* I seem to be missing the subtleties of Branches & Commits.
+* I likely have created some inconsistencies already.
+
 ==== Markup ====
 * I should ascertain what type of wiki this is.
 ** It seems I can select among the supported Markup types, dynamically.
