@@ -1,11 +1,15 @@
 Welcome to my hello-world wiki!
 
 === For the moment ... ===
+* I am trying to confirm that I have an adequate understanding of Branches and Forks
 * This is just a learning exercise.
-* I am however, making a few notes regarding the issue of wether to use a local Git version that sync back here, or not
-** There are twio contenders (so far) ...
+* I am however, making a few notes regarding the issue of whether or not to use a local Git version that sync back here.
+** There are severas contenders (so far) ...
 *** The one provided by Git
-*** ...
+*** The two provided by Atlassian
+**** BitBucket
+**** SourceTree
+* ...
 
 ==== Updating ====
 * I seem to be missing the subtleties of Branches & Commits.
