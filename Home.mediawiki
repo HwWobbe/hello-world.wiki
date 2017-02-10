@@ -1,5 +1,9 @@
 Welcome to my hello-world wiki!
 
+=== just now ... ===
+* I unintentionally deleted my most recent changes by experimenting with a Branch & Pull Request.
+** No real loss, so mostly a positive learning experience.
+
 === For the moment ... ===
 * My immediate goal is to host a TwFive file here at GitHub.  For that ...
 ** I will need to create a new file since my existing ones are too full of "stuff".
