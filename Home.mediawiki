@@ -5,6 +5,11 @@ Welcome to my hello-world wiki!
 ** No real loss, so mostly a positive learning experience.
 
 === For the moment ... ===
+* I am making a few related notes in the wiki and I am watching the reports of my activity to ensure that I have an adequate understanding of how to work in this environment.
+* I can edit the Master, but seem to be having a bit of trouble creating a new Branch.
+* I am starting to "follow" and "watch" other participants such as ...
+* https://github.com/Arlen22/TW5Docs/wiki
+* ...
 * My immediate goal is to host a TwFive file here at GitHub.  For that ...
 ** I will need to create a new file since my existing ones are too full of "stuff".
 * I am trying to confirm that I have an adequate understanding of Branches and Forks
