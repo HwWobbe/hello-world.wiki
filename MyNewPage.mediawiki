@@ -11,10 +11,10 @@ Notes ...
 === 5.0 Findings ===
 
 * individual wiki pages may use different Markup
-* add 6. Conclusions & 7. Recommendations
-** 5.1 Background
 ** eventually the entire TocH structure may be useful
 * There may be benefits to intermixing this site's content with Content at DebateGraph
+
+==== 5.1 Background ====
 
 
 === 6. Conclusions ===
@@ -22,3 +22,5 @@ Notes ...
 # tested re-naming a page (from NewPage to MyNewPage)
 ## any SideBar entries then need an explicit edit
 ### TweH was not rendered as a link initially since new pages must be created explicitly.
+
+=== 7. Recommendations ===
