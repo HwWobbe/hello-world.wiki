@@ -1,4 +1,4 @@
 Testing
 
-* TweH
+* [[TweH]]
 * [[MyNewPage]]
