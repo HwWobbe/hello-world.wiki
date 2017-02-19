@@ -17,4 +17,4 @@ Notes ...
 
 # tested re-naming a page (from NewPage to MyNewPage)
 ## any SideBar entries then need an explicit edit
-### TweH was not rendered as a link.  Try TweHw.
+### TweH was not rendered as a link initially since new pages must be created explicitly.
