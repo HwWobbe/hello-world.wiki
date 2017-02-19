@@ -1,8 +1,6 @@
 Notes ...
 
-# tested re-naming a page (from NewPage to MyNewPage)
-## any SideBar entries then need an explicit edit
-### TweH was not rendered as a link.  Try TweHw.
+* ...
 
 ==== Markup ====
 * I should ascertain what type of wiki this is.
@@ -14,5 +12,9 @@ Notes ...
 * individual wiki pages may use different Markup
 * add 6. Conclusions & 7. Recommendations
 ** 5.1 Background
-** eventually the entire TocH strucure may be useful
+** eventually the entire TocH structure may be useful
 * There may be benefits to intermixing this site's content with Content at DebateGraph
+
+# tested re-naming a page (from NewPage to MyNewPage)
+## any SideBar entries then need an explicit edit
+### TweH was not rendered as a link.  Try TweHw.
