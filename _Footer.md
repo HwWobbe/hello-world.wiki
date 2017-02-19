@@ -1,1 +1,1 @@
-testing the "custom footer"
+This "custom footer" might be useful for more "next page" links
