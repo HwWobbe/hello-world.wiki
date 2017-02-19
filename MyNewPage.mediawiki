@@ -3,6 +3,7 @@ Notes ...
 * ...
 
 ==== Markup ====
+
 * I should ascertain what type of wiki this is.
 ** It seems I can select among the supported Markup types, dynamically.
 * ...
@@ -14,6 +15,9 @@ Notes ...
 ** 5.1 Background
 ** eventually the entire TocH structure may be useful
 * There may be benefits to intermixing this site's content with Content at DebateGraph
+
+
+=== 6. Conclusions ===
 
 # tested re-naming a page (from NewPage to MyNewPage)
 ## any SideBar entries then need an explicit edit
