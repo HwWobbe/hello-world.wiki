@@ -1,0 +1,1 @@
+* try re-naming a page (from NewPage to MyNewPage)
