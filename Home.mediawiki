@@ -25,8 +25,3 @@ Welcome to my hello-world wiki!
 ** careless changes will then need to be reconciled.
 # I unintentionally deleted my most recent changes by experimenting with a Branch & Pull Request.
 ## No real loss, so mostly a positive learning experience.
-
-==== Markup ====
-* I should ascertain what type of wiki this is.
-** It seems I can select among the supported Markup types, dynamically.
-* ...
