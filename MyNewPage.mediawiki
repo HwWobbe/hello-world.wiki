@@ -2,17 +2,15 @@ Notes ...
 
 * ...
 
-==== Markup ====
-
-* I should ascertain what type of wiki this is.
-** It seems I can select among the supported Markup types, dynamically.
-* ...
-
 === 5.0 Findings ===
 
-* individual wiki pages may use different Markup
-** eventually the entire TocH structure may be useful
+==== Markup ====
+
+* It is possible to select among the supported Markup types, dynamically.
+** individual wiki pages may use different Markup
+* eventually the entire TocH structure may be useful
 * There may be benefits to intermixing this site's content with Content at DebateGraph
+** I should review the use of WikiPedia's Username pages in that context
 
 ==== 5.1 Background ====
 
