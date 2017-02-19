@@ -1,3 +1,3 @@
 Testing
-* [[NewPage]]
+* [[MyNewPage]]
 * ?? my Wiki Sidebar ??
