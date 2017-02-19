@@ -2,6 +2,7 @@ Notes ...
 
 # tested re-naming a page (from NewPage to MyNewPage)
 ## any SideBar entries then need an explicit edit
+### TweH was not rendered as a link.  Try TweHw.
 
 ==== Markup ====
 * I should ascertain what type of wiki this is.
