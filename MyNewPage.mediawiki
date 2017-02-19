@@ -4,6 +4,6 @@ Notes ...
 ## any SideBar entries then need an explicit edit
 
 
-!!! 5.0 Findings ...
+=== 5.0 Findings ===
 
 * individual wiki pages may use different Markup
