@@ -11,4 +11,7 @@ Notes ...
 === 5.0 Findings ===
 
 * individual wiki pages may use different Markup
-* add 6. ... & 7. ...
+* add 6. Conclusions & 7. Recommendations
+** 5.1 Background
+** eventually the entire TocH strucure may be useful
+* There may be benefits to intermixing this site's content with Content at DebateGraph
