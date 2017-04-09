@@ -27,5 +27,5 @@ Welcome to my hello-world wiki!
 ## No real loss, so mostly a positive learning experience.
 
 ==== reviewing ====
-* https://github.com/Arlen22/TW5Docs/wiki/Select-Widget-Tips-and-Best-Practices
+* [[https://github.com/Arlen22/TW5Docs/wiki/Select-Widget-Tips-and-Best-Practices]]
 * ...
