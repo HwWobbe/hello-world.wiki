@@ -31,4 +31,4 @@ Welcome to my hello-world wiki!
 * ...
 
 ==== testing ====
-* http://debategraph.org/Stream.aspx?nid=472473&vt=bubble&dc=focus
+* [[http://debategraph.org/Stream.aspx?nid=472473&vt=bubble&dc=focus]]
