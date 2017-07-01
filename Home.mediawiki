@@ -1,4 +1,4 @@
-* Gials (@ debateGraph) = [[http://debategraph.org/Flash/fv.aspx?r=468081]]
+* Goals (@ debateGraph) = [[http://debategraph.org/Flash/fv.aspx?r=468081]]
 
 Welcome to my hello-world wiki!
 
