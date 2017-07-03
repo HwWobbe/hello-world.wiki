@@ -29,6 +29,10 @@ Welcome to my hello-world wiki!
 # I unintentionally deleted my most recent changes by experimenting with a Branch & Pull Request.
 ## No real loss, so mostly a positive learning experience.
 
+==== structuring ====
+* The ToC for this wiki make it easier to craft deeper pages.
+* ...
+
 ==== reviewing ====
 * [[https://github.com/Arlen22/TW5Docs/wiki/Select-Widget-Tips-and-Best-Practices]]
 * ...
