@@ -41,5 +41,20 @@ Welcome to my hello-world wiki!
 * [[http://debategraph.org/Stream.aspx?nid=472473&vt=bubble&dc=focus]]
 * webAdaptor/proxy hints = [[https://groups.google.com/forum/#!topic/tiddlywiki/jHFAGvsym9I]]
 
+
 === Background ===
+Some preliminary comments ... <br>
+* I use ... 
+** wiki(s) a LOT! (especially TiddlyWik) 
+<br>
+.... PdWorks (especially for Tasks) <br>
+.... Diigo 
+...... Bookmarks (several thousands, all tagged consistently with myTW_ways) <br>
+...... Annotations (generally private, simply to avpid cluttering the views of others) <br>
+...... Outliners https://www.diigo.com/user/hanswobbe <br>
+.... http://debategraph.org/Stream.aspx?nid=463450&vt=bubble&dc=focus <br>
+.... link to mySchedudles <br>
+.... (Docs, ... )Google
+.. It's way past time to update my image. <br>
+
 * ...
