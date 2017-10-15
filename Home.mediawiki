@@ -40,3 +40,6 @@ Welcome to my hello-world wiki!
 ==== testing ====
 * [[http://debategraph.org/Stream.aspx?nid=472473&vt=bubble&dc=focus]]
 * webAdaptor/proxy hints = [[https://groups.google.com/forum/#!topic/tiddlywiki/jHFAGvsym9I]]
+
+=== Background ===
+* ...
