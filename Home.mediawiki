@@ -3,6 +3,7 @@
 Welcome to my hello-world wiki!
 
 === For the moment ... ===
+* For now, use the wiki(s) for "just text" to reduce frivolus Commits.  In the mean time, continue relying on DropBox & exploring other options (like DiiGo, given its Outliner capabilities)
 * I need more practice with Branches and PullPequests.
 ** This may be achieved by starting with some text blocks.
 * I am making a few related notes in the wiki and I am watching the reports of my activity to ensure that I have an adequate understanding of how to work in this environment.
