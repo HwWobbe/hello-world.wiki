@@ -2,7 +2,7 @@
 
 Welcome to my hello-world wiki!
 
-=== For the moment ... ===
+=== ( 2018- ) For the moment ... ===
 * I remain focused on Content creation (not program enhancements)
 * For now, use the wiki(s) for "just text" to reduce frivolus Commits.  In the mean time, continue relying on DropBox & exploring other options (like DiiGo, given its Outliner capabilities)
 * I need more practice with Branches and PullPequests.
