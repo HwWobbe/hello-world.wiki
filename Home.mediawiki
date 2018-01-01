@@ -23,6 +23,11 @@ Welcome to my hello-world wiki!
 **** SourceTree
 * ...
 
+=== 2017- ===
+* Completed my FireFox upgrade.
+
+=== Prior ===
+
 ==== Updating ====
 * I seem to be missing the subtleties of Branches & Commits.
 * I likely have created some inconsistencies already.
