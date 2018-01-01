@@ -7,11 +7,8 @@ Welcome to my hello-world wiki!
 * For now, use the wiki(s) for "just text" to reduce frivolus Commits.  In the mean time, continue relying on DropBox & exploring other options (like DiiGo, given its Outliner capabilities)
 * I need more practice with Branches and PullPequests.
 ** This may be achieved by starting with some text blocks.
-* I am making a few related notes in the wiki and I am watching the reports of my activity to ensure that I have an adequate understanding of how to work in this environment.
 * I am trying to confirm that I have an adequate understanding of Branches and Forks
 ** I can edit the Master, but seem to be having a bit of trouble creating a new Branch.
-* I am starting to "follow" and "watch" other participants such as ...
-** ...
 * My immediate goal is to host a TwFive file here at GitHub.  For that ...
 ** I will need to create a new file since my existing ones are too full of "stuff".
 * This is just a learning exercise.
@@ -43,6 +40,12 @@ Welcome to my hello-world wiki!
 ==== reviewing ====
 * [[https://github.com/Arlen22/TW5Docs/wiki/Select-Widget-Tips-and-Best-Practices]]
 * ...
+
+==== learning ====
+
+# I am starting to "follow" and "watch" other participants such as ...
+## ...
+# I am making a few related notes in the wiki and I am watching the reports of my activity to ensure that I have an adequate understanding of how to work in this environment.
 
 ==== testing ====
 * [[http://debategraph.org/Stream.aspx?nid=472473&vt=bubble&dc=focus]]
