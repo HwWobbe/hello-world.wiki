@@ -16,7 +16,8 @@ Welcome to my hello-world wiki!
 
 
 === 2017- ===
-* Completed my FireFox upgrade.
+==== major FireFox upgrade(s) ====
+These caused considerable TiddlyWiki confusion and resolution activity as Browser developers continue their "lock-down" efforts.
 
 === Prior ===
 
