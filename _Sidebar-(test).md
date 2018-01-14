@@ -9,6 +9,6 @@ Testing
 ----
 
 * review how to select the wiki MarkUp type.
-** The control in obvious in Edit View.
+* The control is obvious in Edit View.
 * [[TweH]]
 * [[MyNewPage]]
