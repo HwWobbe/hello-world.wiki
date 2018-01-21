@@ -12,7 +12,8 @@ Welcome to my hello-world wiki!
 ** This may be achieved by starting with some text blocks.
 * I am trying to confirm that I have an adequate understanding of Branches and Forks
 ** I can edit the Master, but seem to be having a bit of trouble creating a new Branch.
-
+* GitHub projects that interest me ...
+** https://github.com/jupyter
 
 === 2017- ===
 ==== major FireFox upgrade(s) ====
