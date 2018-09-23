@@ -1,1 +1,1 @@
-https://github.com/HwWobbe/hello-world/wiki ; https://github.com/Arlen22/TW5Docs/wiki
+https://github.com/HwWobbe/WipHww ; https://github.com/Arlen22/TW5Docs/wiki
