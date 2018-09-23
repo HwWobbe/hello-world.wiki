@@ -1,1 +1,1 @@
-A "custom footer" might be useful for more "next page" links ; https://github.com/Arlen22/TW5Docs/wiki
+https://github.com/HwWobbe/hello-world/wiki ; https://github.com/Arlen22/TW5Docs/wiki
